@@ -1,0 +1,641 @@
+/* Without scripts, the three case studies remain ordinary links. */
+.stage .demo-frame {
+  display: contents;
+}
+.stage .feature-copy {
+  order: 2;
+}
+.scene-nav,
+.scene-links,
+.example {
+  display: none;
+}
+@media (max-width: 780px) {
+  .stage .feature-copy {
+    order: initial;
+  }
+  .stage .feature .art {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .stage .feature .feature-copy {
+    grid-column: 2;
+  }
+}
+@media (max-width: 560px) {
+  .stage .feature-copy {
+    order: 2;
+  }
+}
+.cinema {
+  position: relative;
+}
+#projects.cinema {
+  padding-top: clamp(42px, 5svh, 70px);
+  padding-bottom: 44px;
+}
+.cinema::after {
+  content: "";
+  display: block;
+  height: var(--extra, 0);
+}
+.cinema .stage {
+  position: sticky;
+  top: var(--pin, 90px);
+}
+.cinema .section-head {
+  margin-bottom: clamp(11px, 2.1svh, 25px);
+}
+.cinema .overline {
+  margin-bottom: 8px;
+}
+.cinema h2 {
+  font-size: clamp(36px, min(4.2vw, 6.8vh), 58px);
+}
+.interactive .features {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+.cinema .feature {
+  grid-area: 1/1;
+}
+.cinema .features {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto;
+  overflow: clip;
+  border-radius: 22px;
+  isolation: isolate;
+  position: relative;
+  background: #0a121a;
+}
+.interactive .feature {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1fr 1fr;
+  gap: 3.5%;
+  padding: clamp(28px, min(4vw, 6svh), 78px);
+  min-height: clamp(365px, 52svh, 576px);
+  box-shadow: inset 0 1px #ffffff0a;
+  border-radius: 22px;
+  overflow: hidden;
+  isolation: isolate;
+  animation: none;
+  transition: none;
+
+  border-color: color-mix(in srgb, var(--accent) 18%, #1a2934);
+  background:
+    radial-gradient(ellipse at 82% 40%, var(--bloom), transparent 62%),
+    linear-gradient(126deg, #0b121b, #101923);
+}
+.interactive .feature::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-size: 36px 36px;
+  background-image:
+    linear-gradient(#c4edff0d 1px, transparent 1px),
+    linear-gradient(90deg, #c4edff0d 1px, transparent 1px);
+  mask-image: linear-gradient(to right, transparent 26%, black);
+}
+.interactive .feature::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--bg);
+  opacity: 0;
+  pointer-events: none;
+}
+.visionguard {
+  --accent: #6aedd5;
+  --bloom: #13444c;
+}
+.microinfer {
+  --accent: #aaa9ff;
+  --bloom: #242a57;
+}
+.ledgerlens {
+  --accent: #7de2af;
+  --bloom: #103e34;
+}
+.interactive .feature-copy {
+  order: 0;
+  display: block;
+  padding: 0;
+}
+.interactive .index {
+  font-size: 12px;
+  color: var(--accent);
+  margin-bottom: 18px;
+}
+.interactive .index span {
+  color: var(--accent);
+}
+.interactive .feature h3 {
+  font-size: clamp(39px, 4vw, 68px);
+  letter-spacing: -0.06em;
+}
+.interactive .feature h3 a {
+  display: inline;
+}
+.interactive .feature h3 svg,
+.interactive .feature h3 a::after {
+  display: none;
+}
+.interactive .feature p {
+  font-size: clamp(16px, 1.24vw, 21px);
+  line-height: 1.55;
+  margin: 17px 0 21px;
+  max-width: 27em;
+}
+.interactive .tags {
+  margin: 0;
+}
+.interactive .scene-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 1.8vw, 30px);
+  flex-wrap: wrap;
+  margin-top: clamp(23px, 3.8svh, 44px);
+}
+.scene-links .button {
+  background: var(--accent);
+  color: #080d16;
+  min-height: 45px;
+  border-color: transparent;
+  padding: 0 18px;
+}
+.scene-links .button svg:last-child {
+  color: #080d16;
+  width: 16px;
+}
+.scene-links .button:hover svg {
+  transform: translateX(3px);
+}
+.scene-links .text-link {
+  color: #d8dfe8;
+}
+.interactive .demo-frame {
+  display: block;
+  position: relative;
+  max-width: 500px;
+  width: 100%;
+  justify-self: center;
+  align-self: center;
+}
+.interactive .demo-frame .art {
+  width: 100%;
+  aspect-ratio: auto;
+  height: clamp(185px, min(27svh, 21.5vw), 344px);
+  min-height: 0;
+  background: none;
+  border: 0;
+  overflow: visible;
+}
+.interactive .demo-frame .art::before {
+  display: none;
+}
+.interactive .feature:hover,
+.interactive .feature:hover .art > div,
+.interactive .feature:focus-within {
+  transform: none;
+}
+.interactive .art .vg-art {
+  height: 95%;
+  width: auto;
+  aspect-ratio: 1;
+  box-shadow: 0 12px 50px #0006;
+}
+.interactive .scan img {
+  image-rendering: auto;
+}
+.interactive .feature .scan span,
+.interactive .feature .scan .map {
+  animation: none;
+}
+.interactive .scan .map {
+  clip-path: inset(0 0 0 var(--split, 32%));
+}
+.interactive .scan span {
+  left: var(--split, 32%);
+}
+.interactive .vg-art > b {
+  font-size: 10px;
+  right: -20%;
+}
+.interactive .art .mi-art {
+  width: min(95%, 424px);
+  font-size: clamp(12px, 3cqw, 16px);
+  padding: 12px 0;
+}
+.interactive .plot-row i {
+  transition: width 0.54s cubic-bezier(0.25, 0.6, 0.3, 1);
+}
+.interactive .ll-art {
+  width: 58%;
+  height: 88%;
+}
+.interactive .paper {
+  height: 99%;
+  width: 56%;
+  top: 0;
+  overflow: hidden;
+}
+.interactive .review-tag {
+  transition: opacity 0.4s;
+  overflow: hidden;
+}
+.interactive .feature.candidate-b .pending {
+  color: #ffe3b6;
+  box-shadow: 0 0 36px #ffa72144;
+}
+.interactive .example {
+  position: relative;
+  display: grid;
+  gap: 10px;
+  background: #081018c9;
+  border: 1px solid #bed6eb29;
+  box-shadow: 0 15px 36px #0003;
+  font: 400 12px/1.4 var(--mono);
+  color: var(--copy);
+  width: 94%;
+  margin: 12px auto 0;
+  padding: 15px 19px;
+  border-radius: 13px;
+}
+.example strong {
+  font-weight: 400;
+  color: #ffce88;
+}
+.example small,
+.example output {
+  font-size: clamp(11px, 0.88vw, 14px);
+  color: #c3cfdc;
+  text-align: center;
+}
+.meter,
+.control-line,
+.modes {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+}
+.meter span {
+  color: var(--white);
+  font-size: 12px;
+}
+.control-line {
+  font-size: 11px;
+}
+.control-line input {
+  flex: 1;
+  min-width: 0;
+  cursor: ew-resize;
+  accent-color: var(--accent);
+}
+.modes {
+  gap: 4px;
+}
+.modes button {
+  font-size: 12px;
+  min-height: 32px;
+  border-radius: 6px;
+  width: 50%;
+  color: #c6d3dc;
+}
+.modes button:hover {
+  color: var(--accent);
+  background: #9bc3fb0d;
+}
+.modes button[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--accent) 17%, transparent);
+  color: var(--accent);
+}
+.cinema .scene-nav {
+  display: flex;
+  position: relative;
+  gap: 0;
+  border-bottom: 1px solid #354253;
+  width: 100%;
+  margin-bottom: clamp(15px, 2.6svh, 30px);
+}
+.scene-nav button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  font: 500 clamp(15px, 1.25vw, 20px) var(--display);
+  gap: 12px;
+  width: 33.333%;
+  padding: 10px 0 15px;
+}
+.scene-nav b {
+  font: 400 11px var(--mono);
+  color: #9cabbb;
+}
+.scene-nav button[aria-pressed="true"],
+.scene-nav button:hover {
+  color: var(--white);
+}
+.scene-nav button[aria-pressed="true"] b {
+  color: var(--teal);
+}
+.track {
+  position: absolute;
+  top: calc(100% - 1px);
+  height: 2px;
+  width: calc(100% / 3);
+  left: 0;
+  background: var(--teal);
+  box-shadow: 0 -1px 12px #62ffd971;
+}
+@media (max-width: 1080px) {
+  .interactive .feature {
+    gap: 2%;
+    padding: 30px;
+  }
+  .interactive .scene-links {
+    gap: 13px;
+  }
+  .interactive .scene-links a {
+    font-size: 13px;
+  }
+  .interactive .scene-links .button {
+    padding-inline: 14px;
+  }
+  .interactive .example {
+    width: 99%;
+    padding-inline: 14px;
+  }
+  .interactive .feature .tags li {
+    font-size: 11px;
+  }
+}
+@media (max-height: 790px) and (min-width: 781px) {
+  .interactive .feature {
+    min-height: 342px;
+    padding-block: 26px;
+  }
+  .interactive .demo-frame .art {
+    height: 190px;
+  }
+  .interactive .feature h3 {
+    font-size: 47px;
+  }
+  .interactive .feature .mi-art {
+    max-width: 390px;
+  }
+  .interactive .art .plot-row,
+  .interactive .art .plot-title,
+  .interactive .art .mi-art small {
+    margin-block: 12px;
+  }
+  .interactive .art .plot-row i {
+    height: 18px;
+  }
+  .interactive .feature p {
+    margin: 15px 0;
+  }
+  .interactive .ll-art {
+    max-width: 268px;
+  }
+  .interactive .paper {
+    padding: 15px;
+  }
+}
+@media (max-width: 780px) {
+  .interactive .features {
+    grid-template-columns: 1fr;
+  }
+  .interactive .feature {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+    gap: 19px;
+    align-content: center;
+    padding: 24px;
+  }
+  .interactive .feature .feature-copy {
+    grid-row: 2;
+    grid-column: 1;
+    align-self: start;
+  }
+  .interactive .feature .demo-frame {
+    grid-row: 1;
+    grid-column: 1;
+    width: 100%;
+    max-width: 395px;
+  }
+  .interactive .feature h3 {
+    font-size: 34px;
+  }
+  .interactive .feature p {
+    font-size: 15px;
+    line-height: 1.44;
+    margin: 9px 0 12px;
+    max-width: 38em;
+  }
+  .interactive .index,
+  .interactive .tags {
+    display: none;
+  }
+  .interactive .feature .scene-links {
+    margin-top: 15px;
+  }
+  .interactive .feature .scene-links .button {
+    min-height: 38px;
+  }
+  .interactive .feature .art {
+    height: clamp(137px, 20svh, 199px);
+  }
+  .interactive .example {
+    gap: 5px;
+    padding: 10px 12px;
+  }
+  .interactive .modes button {
+    min-height: 30px;
+  }
+  .interactive .meter,
+  .interactive .meter span,
+  .interactive .control-line,
+  .interactive .example output,
+  .interactive .example small {
+    font-size: 11px;
+  }
+  .cinema .section-head {
+    margin-bottom: 10px;
+  }
+  .cinema .scene-nav {
+    margin-bottom: 16px;
+  }
+  .scene-nav button {
+    font-size: 14px;
+    padding: 12px 0;
+  }
+  .cinema .scene-nav b,
+  .cinema .overline {
+    display: none;
+  }
+  .interactive .feature .ll-art {
+    max-width: 222px;
+  }
+  .interactive .example {
+    transform: none;
+  }
+  .interactive .feature .vg-art > b {
+    right: -30%;
+    font-size: 9px;
+  }
+}
+@media (max-width: 475px) {
+  .interactive .feature {
+    padding: 18px;
+    gap: 16px;
+  }
+  .interactive .feature .scene-links {
+    gap: 16px;
+  }
+  .interactive .feature .scene-links a {
+    font-size: 12px;
+    gap: 7px;
+  }
+  .interactive .feature .scene-links .button {
+    padding-inline: 11px;
+  }
+  .interactive .feature .art {
+    height: min(19svh, 42vw);
+  }
+  .scene-nav button {
+    font-size: clamp(12px, 3.3vw, 15px);
+  }
+  .cinema .section-head h2 {
+    font-size: clamp(28px, 8vw, 36px);
+  }
+  .interactive .meter,
+  .interactive .meter span,
+  .interactive .control-line,
+  .interactive .example output,
+  .interactive .example small {
+    font-size: 10px;
+  }
+}
+
+/* Browser-driven transitions follow the native scrollbar, trackpad or touch.
+   Adjacent panels overlap so a missed frame cannot expose a blank backdrop. */
+@keyframes depart {
+  from {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+  to {
+    transform: translate3d(0, -45px, 0);
+    opacity: 0.14;
+  }
+}
+@keyframes lift {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    transform: translate3d(0, 60px, 0) scale(1.095);
+  }
+}
+@keyframes first-card {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 1;
+  }
+  48%,
+  100% {
+    transform: translate3d(0, -6%, 0) scale(0.96);
+    opacity: 0.4;
+  }
+}
+@keyframes middle-card {
+  0% {
+    transform: translate3d(0, 101%, 0) scale(1);
+    opacity: 1;
+  }
+  47%,
+  53% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(0, -6%, 0) scale(0.96);
+    opacity: 0.4;
+  }
+}
+@keyframes last-card {
+  0%,
+  52% {
+    transform: translate3d(0, 101%, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+@keyframes indicator {
+  to {
+    transform: translate3d(200%, 0, 0);
+  }
+}
+@keyframes middle-widget {
+  0% {
+    transform: translate3d(0, 60px, 0);
+  }
+  48%,
+  52% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, -24px, 0);
+  }
+}
+@keyframes last-widget {
+  0%,
+  52% {
+    transform: translate3d(0, 60px, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+@supports (animation-timeline: scroll(root)) and (animation-range: 1px 2px) {
+  .running .hero-copy:not(:focus-within),
+  .running .instrument {
+    animation: depart auto linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0px var(--exit, 580px);
+  }
+  .running .instrument {
+    animation-name: lift;
+  }
+  .running .cinema .feature,
+  .running .cinema .track,
+  .running .cinema .demo-frame {
+    animation: first-card auto cubic-bezier(0.32, 0.1, 0.68, 0.9) both;
+    animation-timeline: scroll(root);
+    animation-range: var(--begin) var(--finish);
+  }
+  .running .cinema .track {
+    animation-name: indicator;
+    animation-timing-function: linear;
+  }
+  .running .cinema .microinfer {
+    animation-name: middle-card;
+  }
+  .running .cinema .ledgerlens {
+    animation-name: last-card;
+  }
+  .running .cinema .visionguard .demo-frame {
+    animation-name: none;
+  }
+  .running .cinema .microinfer .demo-frame {
+    animation-name: middle-widget;
+  }
+  .running .cinema .ledgerlens .demo-frame {
+    animation-name: last-widget;
+  }
+}

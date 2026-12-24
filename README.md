@@ -1,44 +1,43 @@
-# Data Analysis Portfolio
+# Niharika Choudhary · Engineering portfolio
 
-Personal portfolio website showcasing my data analysis projects, dashboards, and technical skills.
+[Portfolio](https://nullinthehead.github.io/DA-Portfolio/) · [GitHub](https://github.com/NullInTheHead)
 
-## Live Website
-https://nullinthehead.github.io/DA-Portfolio/
+A static portfolio of fourteen projects across machine learning, analytics, application development and computer systems. The three original analytics studies remain together under Data Analytics & Business Intelligence.
 
-## About
-This portfolio highlights my work in:
-- Data Analysis
-- Dashboarding
-- Statistical Analysis
-- Pricing Intelligence
-- ETL Pipelines
-- Business Insights
+## Explore
 
-Built with a minimal dark-themed UI focused on readability and professional presentation.
+- Step through a cold read and the next three hits in the direct-mapped cache. The diagram illustrates the storage layout. It does not run the RTL.
+- Slide between a real cable test image and its anomaly map, compare the GPT-2 weight formats or check the timing and amount of two synthetic debits.
+- Filter the project index by domain, technology, project type or status. **Surprise me** opens one matching study.
+- The three flagship studies lead to source, demos and measurement protocols. The other studies distinguish individual contributions from team results.
 
-## Technologies Used
-- HTML
-- CSS
-- JavaScript
+## Local development
 
-## Featured Projects
-### Blinkit Pricing Intelligence Dashboard
-- Analysed 5,000+ orders across 268 products
-- KMeans clustering for pricing segmentation
-- Revenue uplift simulation and seasonal analysis
+Open `index.html` directly to browse the checked-in version. Rebuild with Node.js 20 or newer after changing content.
 
-### US House Price Analysis
-- EDA on 11,410 residential listings
-- Built a 5-stage ETL pipeline
-- Statistical testing using Welch’s t-test
+```sh
+npm ci
+npm run build
+npm test
+npx playwright install chromium
+npm run test:browser
+```
 
-### Retail Store Sales Analysis
-- Cleaned 12,575 transactional records
-- Revenue and discount impact analysis
-- Interactive KPI dashboard
+The build and static tests use Node built-ins. Playwright and axe-core are test dependencies. With desktop Chrome installed, `PORTFOLIO_BROWSER=chrome npm run test:browser` uses that browser instead. The test server binds to a temporary local port under `/DA-Portfolio/`.
 
-## Run Locally
-Clone the repository and open `index.html` in your browser.
+## Files
 
-```bash
-git clone https://github.com/NullInTheHead/DA-Portfolio.git
+- `_src/projects.mjs` holds project data, results, attributions, links and contact details.
+- `_src/build.mjs` writes the homepage, study pages, site icon and 404 document. `_src/chip.mjs` and `_src/graphics.mjs` draw the diagrams. `_src/showcase.mjs` supplies the recorded examples and controls.
+- `assets/style.css` and `assets/site.js` handle layout, navigation, the index, cache reads and figure viewer. `assets/showcase.css` and `assets/showcase.js` handle the homepage demonstration.
+- `_src/site.test.mjs` checks data and generated paths. `_src/browser.cjs` checks responsive layouts, controls, keyboard focus, image decoding, browser errors and selected WCAG rules.
+
+Commit generated HTML together with source changes. GitHub Pages publishes the root of `main`. Keep the existing repository path when testing absolute 404 links. Normal pages use relative paths and have no client-side routing requirement.
+
+## Motion and media
+
+The project deck follows native scrolling. Small windows, reduced motion and browsers without scroll timelines get stacked examples. With JavaScript unavailable, case study links and all project information remain accessible. The motion preference is saved locally when the browser permits it.
+
+The cable images and inspection screenshots use MVTec AD © MVTec Software GmbH under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The cable example is a crop of the missing-wire test image 000. Adaptations include resizing, WebP conversion, model score overlays and screenshots. These derivatives retain the same licence. See the [VisionGuard study](projects/visionguard/index.html) and its linked protocol.
+
+Other evidence images and charts are identified in the corresponding project pages. Blinkit pricing outcomes are simulated. LedgerLens demonstrations use synthetic invoices. Space Grotesk, Manrope and IBM Plex Mono are served locally with their licence files in `assets/fonts/`.

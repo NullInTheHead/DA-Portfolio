@@ -11,12 +11,17 @@
 <meta property="og:description" content="Engineering projects in machine learning, analytics, software and computer architecture by Niharika Choudhary.">
 <meta property="og:url" content="https://nullinthehead.github.io/DA-Portfolio/">
 <meta property="og:image" content="https://nullinthehead.github.io/DA-Portfolio/assets/social.png">
+<meta property="og:image:alt" content="Niharika Choudhary and a three-layer diagram of a direct-mapped cache">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
 <link rel="canonical" href="https://nullinthehead.github.io/DA-Portfolio/">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/space-grotesk.woff2">
 <link rel="stylesheet" href="assets/style.css">
 <script defer src="assets/site.js"></script>
+<link rel="stylesheet" href="assets/showcase.css">
+<script defer src="assets/showcase.js"></script>
 </head>
 <body id="home">
 <a class="skip" href="#content">Skip to content</a>
@@ -38,7 +43,7 @@
   <div class="hero-copy">
    <div class="eyebrow"><span></span>Computer Science &amp; AI</div>
    <h1 id="intro">Niharika<br><span>Choudhary</span><i>.</i></h1>
-   <p>I build machine learning systems, data tools and software, from the processor to the interface.</p>
+   <p>I build ML systems, data tools and web apps. Sometimes I take “full stack” all the way down to Verilog.</p>
    <div class="hero-actions"><a href="#projects" class="button primary">Explore projects <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
     <a href="https://github.com/NullInTheHead" class="button" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M9 21.5v-3c0-.9.3-1.6.8-2-3.8-.4-6-2-6-5.9 0-1.2.4-2.4 1.4-3.5-.4-1-.4-2.4.2-3.6 1.5 0 2.8.7 3.7 1.4a13 13 0 0 1 5.8 0c1-.7 2.2-1.4 3.7-1.4.6 1.2.6 2.6.2 3.6 1 1.1 1.4 2.3 1.4 3.5 0 3.9-2.2 5.5-6 5.9.5.4.8 1.1.8 2v3M9 19c-4 1.4-4.5-2.3-6.2-2.3"/></svg> GitHub <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
     <a href="#contact" class="text-link">Get in touch <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
@@ -111,30 +116,62 @@
   </figure>
  </div>
 </section>
- <section class="wrap section" id="projects" aria-labelledby="selected-heading">
+ <section class="wrap section" id="projects" aria-labelledby="selected-heading"><div class="stage">
  <div class="section-head"><div><span class="overline">01 / Featured projects</span><h2 id="selected-heading">Selected work<span>.</span></h2></div><a href="#domains" class="text-link all-link">All 14 projects <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a></div>
- <div class="features"><article class="feature visionguard reveal" style="--order:0">
- <div class="art" aria-hidden="true"><div class="vg-art"><div class="scan"><img src="assets/work/vg-image.webp" alt=""><img class="map" src="assets/work/vg-heat.webp" alt=""><span></span></div><i></i><i></i><i></i><i></i><b>PATCHCORE</b></div></div>
+ <div class="scene-nav" role="group" aria-label="Jump to a featured project"><button type="button" data-scene="0" aria-controls="story-visionguard"><b>01</b> VisionGuard</button><button type="button" data-scene="1" aria-controls="story-microinfer"><b>02</b> MicroInfer</button><button type="button" data-scene="2" aria-controls="story-ledgerlens"><b>03</b> LedgerLens</button><span class="track"></span></div>
+ <div class="features"><article class="feature visionguard" id="story-visionguard" style="--order:0">
  <div class="feature-copy">
- <div class="index"><span>01</span> / Computer vision</div>
- <h3><a href="projects/visionguard/index.html">VisionGuard <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></h3>
- <p>A visual inspection system that finds defects and tests what happens when the camera or product changes.</p><ul class="tags"><li>Python</li><li>PyTorch</li><li>ONNX</li></ul>
- </div></article><article class="feature microinfer reveal" style="--order:1">
- <div class="art" aria-hidden="true"><div class="mi-art"><div class="plot-title">GPT-2 <span>WEIGHTS / MiB</span></div><div class="plot-row" style="--n:0"><span>FP32</span><div><i style="--w:100%"></i></div><b>474.70</b></div><div class="plot-row" style="--n:1"><span>INT8</span><div><i style="--w:27.099220560353903%"></i></div><b>128.64</b></div><div class="plot-row" style="--n:2"><span>INT4*</span><div><i style="--w:14.689277438382137%"></i></div><b>69.73</b></div><small>* CENTERED</small></div></div>
+  <div class="index"><span>01</span> / Computer vision</div>
+  <h3><a href="projects/visionguard/index.html">VisionGuard <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></h3>
+  <p>A visual inspection system that finds defects and tests what happens when the camera or product changes.</p><ul class="tags"><li>Python</li><li>PyTorch</li><li>ONNX</li></ul>
+  <div class="scene-links"><a class="button" href="projects/visionguard/index.html">Case study <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a class="text-link" href="https://huggingface.co/spaces/NullInTheHead/visionguard" target="_blank" rel="noopener noreferrer">Try the inspector<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+ </div>
+ <div class="demo-frame">
+  <div class="art" aria-hidden="true"><div class="vg-art"><div class="scan"><img src="assets/work/vg-image.webp" alt=""><img class="map" src="assets/work/vg-heat.webp" alt=""><span></span></div><i></i><i></i><i></i><i></i><b>PATCHCORE</b></div></div>
+  <div class="example cable">
+ <div class="meter"><span>Missing wire · 000</span><strong>Missed defect</strong></div>
+ <div class="control-line"><span>Original</span><input id="split" aria-label="Reveal the original cable image" type="range" min="0" max="100" value="32"><span>Heatmap</span></div>
+ <small>Score 1.741 · Threshold 1.993</small>
+</div>
+ </div>
+ </article><article class="feature microinfer" id="story-microinfer" style="--order:1">
  <div class="feature-copy">
- <div class="index"><span>02</span> / ML systems</div>
- <h3><a href="projects/microinfer/index.html">MicroInfer <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></h3>
- <p>A C++ inference engine for GPT-2 and Qwen that measures the cost of smaller weights on a CPU.</p><ul class="tags"><li>C++17</li><li>Arm NEON</li><li>Python</li></ul>
- </div></article><article class="feature ledgerlens reveal" style="--order:2">
- <div class="art" aria-hidden="true"><div class="ll-art"><div class="paper"><b>INVOICE</b><span>REVIEW / 100</span><hr><i></i><i></i><i></i><i></i><i></i><em></em></div><div class="review-tag"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg><span><b>38</b> proposed</span></div><div class="review-tag pending"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M3 7h5m4 0h9M3 17h10m4 0h4M8 4h4v6H8zm5 10h4v6h-4z"/></svg><span><b>62</b> to review</span></div></div></div>
+  <div class="index"><span>02</span> / ML systems</div>
+  <h3><a href="projects/microinfer/index.html">MicroInfer <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></h3>
+  <p>A C++ inference engine for GPT-2 and Qwen that measures the cost of smaller weights on a CPU.</p><ul class="tags"><li>C++17</li><li>Arm NEON</li><li>Python</li></ul>
+  <div class="scene-links"><a class="button" href="projects/microinfer/index.html">Case study <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a class="text-link" href="https://github.com/NullInTheHead/microinfer/blob/main/demo.mp4" target="_blank" rel="noopener noreferrer">Captioned walkthrough<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+ </div>
+ <div class="demo-frame">
+  <div class="art" aria-hidden="true"><div class="mi-art"><div class="plot-title">GPT-2 <span>WEIGHTS / MiB</span></div><div data-size="474.7" data-perplexity="29.9511" class="plot-row" style="--n:0"><span>FP32</span><div><i style="--w:100%"></i></div><b>474.70</b></div><div data-size="128.64" data-perplexity="30.2415" class="plot-row" style="--n:1"><span>INT8</span><div><i style="--w:27.099220560353903%"></i></div><b>128.64</b></div><div data-size="69.73" data-perplexity="33.7608" class="plot-row" style="--n:2"><span>INT4*</span><div><i style="--w:14.689277438382137%"></i></div><b>69.73</b></div><small>* CENTERED</small></div></div>
+  <div class="example weights">
+ <div class="modes" role="group" aria-label="GPT-2 comparison">
+ <button aria-pressed="true" data-measure="size">File size</button>
+ <button aria-pressed="false" data-measure="perplexity">Perplexity</button></div>
+ <output>FP32 474.70 · INT8 128.64 · INT4* 69.73 MiB</output>
+</div>
+ </div>
+ </article><article class="feature ledgerlens" id="story-ledgerlens" style="--order:2">
  <div class="feature-copy">
- <div class="index"><span>03</span> / Document intelligence</div>
- <h3><a href="projects/ledgerlens/index.html">LedgerLens <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></h3>
- <p>A local invoice review desk that connects extracted fields to the original document and checks bank matches.</p><ul class="tags"><li>Python</li><li>FastAPI</li><li>SQLite</li></ul>
- </div></article></div>
+  <div class="index"><span>03</span> / Document intelligence</div>
+  <h3><a href="projects/ledgerlens/index.html">LedgerLens <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></h3>
+  <p>A local invoice review desk that connects extracted fields to the original document and checks bank matches.</p><ul class="tags"><li>Python</li><li>FastAPI</li><li>SQLite</li></ul>
+  <div class="scene-links"><a class="button" href="projects/ledgerlens/index.html">Case study <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a class="text-link" href="https://huggingface.co/spaces/NullInTheHead/ledgerlens" target="_blank" rel="noopener noreferrer">Open the review desk<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+ </div>
+ <div class="demo-frame">
+  <div class="art" aria-hidden="true"><div class="ll-art"><div class="paper"><b>INVOICE</b><span>REVIEW / 100</span><hr><i></i><i></i><i></i><i></i><i></i><em></em></div><div class="review-tag"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg><span><b>38</b> proposed</span></div><div class="review-tag pending"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M3 7h5m4 0h9M3 17h10m4 0h4M8 4h4v6H8zm5 10h4v6h-4z"/></svg><span><b>62</b> to review</span></div></div></div>
+  <div class="example invoice">
+ <div class="meter"><span>INV-2300 · ₹2,945.00</span><strong>Needs review</strong></div>
+ <div class="modes" role="group" aria-label="Compare candidate bank debits">
+ <button aria-pressed="true" data-payment="0">Debit A</button>
+ <button aria-pressed="false" data-payment="1">Debit B</button>
+ </div><output>₹2,945.00 · 5 days later · Exact amount</output>
+</div>
+ </div>
+ </article></div></div>
  </section>
  <section class="section wrap library" id="domains" aria-labelledby="library-heading">
- <div class="section-head"><div><span class="overline">02 / Domains</span><h2 id="library-heading">Project index<span>.</span></h2></div></div>
+ <div class="section-head"><div><span class="overline">02 / Domains</span><h2 id="library-heading">Project index<span>.</span></h2></div>
+ <a id="random-study" class="text-link" aria-label="Surprise me with a case study from these results" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 8h.1M12 12h.1M16 16h.1M8 16h.1M16 8h.1" stroke-width="3"/></svg> Surprise me</a></div>
  <div class="filter" hidden>
 <div class="disciplines" role="group" aria-label="Filter by domain"><button type="button" data-domain="" aria-pressed="true"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>All work<span>14</span></button><button type="button" data-domain="ml" aria-pressed="false"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="m4 7 8-5 8 5v10l-8 5-8-5ZM4 7l8 5 8-5m-8 5v10M8 4.5l8 5v5"/></svg>Machine learning<span>04</span></button><button type="button" data-domain="data" aria-pressed="false"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M3 20h18M5 16v-5m7 5V5m7 11V9M3 8l8-6 7 4 3-2"/></svg>Data analytics<span>03</span></button><button type="button" data-domain="software" aria-pressed="false"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg>Software<span>04</span></button><button type="button" data-domain="systems" aria-pressed="false"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M5 5h14v14H5ZM9 9h6v6H9ZM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></svg>Systems<span>03</span></button></div>
 <form id="filters"><label>Technology<span class="select"><select name="technology"><option value="">All technologies</option><option>Arm NEON</option><option>C++17</option><option>CLIP</option><option>CMake</option><option>DNS</option><option>Data Studio</option><option>Docker</option><option>Express</option><option>FastAPI</option><option>Firebase</option><option>Google Sheets</option><option>HTTP</option><option>Icarus Verilog</option><option>JavaScript</option><option>MongoDB</option><option>MySQL</option><option>Nginx</option><option>Node.js</option><option>OCR</option><option>ONNX</option><option>PatchCore</option><option>Pivot tables</option><option>Prisma</option><option>PyTorch</option><option>Python</option><option>React</option><option>Recharts</option><option>SQLite</option><option>Streamlit</option><option>Tableau</option><option>Verilog</option><option>XGBoost</option><option>Yosys</option><option>pandas</option><option>scikit-learn</option></select><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></span></label><label>Type<span class="select"><select name="type"><option value="">All types</option><option>Analysis</option><option>Application</option><option>Dashboard</option><option>Engine</option><option>Hardware</option><option>Lab</option><option>Research</option></select><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></span></label><label>Status<span class="select"><select name="status"><option value="">All statuses</option><option>Active research</option><option>Benchmarked</option><option>Frontend live</option><option>Lab tested</option><option>Notebook</option><option>Prototype</option><option>Published study</option><option>Simulated</option><option>Source available</option><option>Working demo</option></select><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></span></label>
@@ -366,16 +403,17 @@
  <a class="row-link" href="https://hashicy.github.io/TeamX/" target="_blank" rel="noopener noreferrer">Explore the lab<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
 </article></div>
  </section></div>
- <div id="empty" hidden><h3>No projects match these filters.</h3><button class="button" type="reset" form="filters">Show all projects <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button></div>
+ <div id="empty" hidden><h3>No matches. Even my side projects have limits.</h3><button class="button" type="reset" form="filters">Show all projects <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button></div>
  </section>
  <section class="wrap section about" id="about" aria-labelledby="about-heading">
  <div class="about-copy"><span class="overline">03 / About</span><h2 id="about-heading">About me<span>.</span></h2>
  <p>I’m Niharika, a B.Tech student in Computer Science &amp; Artificial Intelligence at Newton School of Technology.</p>
- <p>I like finding out where a system breaks. Sometimes that means tracking a missed defect back to a threshold. Other times it means reading a cache waveform or asking what a sales average leaves out.</p>
+ <p>My GitHub handle is NullInTheHead. My browser tabs would like to dispute that.</p>
+ <p>I like questions that take me across a few layers of a system. “Why is this slow?” might end in a database query, a Python loop or a long afternoon with a CPU profiler.</p>
  <div class="inline-links"><a class="link" href="https://github.com/NullInTheHead/B_G8_HOUSEPRICELIST/blob/main/resume%20and%20portfolio/niharika/resume.pdf" target="_blank" rel="noopener noreferrer">View résumé<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="link" href="https://linkedin.com/in/niha-rika" target="_blank" rel="noopener noreferrer">LinkedIn<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
  </div><div class="toolkit"><h3>Technical toolkit</h3><dl><div><dt>Programming</dt><dd>Python · C++17 · JavaScript · SQL</dd></div><div><dt>Machine learning</dt><dd>PyTorch · scikit-learn · ONNX Runtime</dd></div><div><dt>Data &amp; analytics</dt><dd>pandas · NumPy · Tableau · Data Studio</dd></div><div><dt>Frontend &amp; backend</dt><dd>React · FastAPI · Node.js · Express · Prisma</dd></div><div><dt>Systems &amp; hardware</dt><dd>Verilog · Icarus Verilog · Yosys · Arm NEON</dd></div><div><dt>Tools &amp; infrastructure</dt><dd>Git · GitHub Actions · Docker · Nginx</dd></div></dl></div>
  </section>
- <section id="contact" class="contact"><div class="wrap"><span class="overline">04 / Contact</span><h2>Get in touch<span>.</span></h2><p>Interested in a project, an internship or a collaboration?</p>
+ <section id="contact" class="contact"><div class="wrap"><span class="overline">04 / Contact</span><h2>Get in touch<span>.</span></h2><p>I’m open to internships, collaborations and extremely specific bug reports.</p>
  <div class="email"><a href="mailto:niharikac983@gmail.com">niharikac983@gmail.com <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><button class="round" id="copy" aria-label="Copy email address" title="Copy email address" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M8 8h12v13H8zM4 16V3h12"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="m4 12 5 5L20 6"/></svg></button></div>
  <span role="status" id="copy-state"></span>
  <div class="inline-links"><a class="link" href="https://github.com/NullInTheHead" target="_blank" rel="noopener noreferrer">GitHub<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="link" href="https://linkedin.com/in/niha-rika" target="_blank" rel="noopener noreferrer">LinkedIn<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="link" href="https://github.com/NullInTheHead/B_G8_HOUSEPRICELIST/blob/main/resume%20and%20portfolio/niharika/resume.pdf" target="_blank" rel="noopener noreferrer">Résumé<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>

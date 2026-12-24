@@ -11,12 +11,16 @@
 <meta property="og:description" content="A C++ inference engine for GPT-2 and Qwen that measures the cost of smaller weights on a CPU.">
 <meta property="og:url" content="https://nullinthehead.github.io/DA-Portfolio/projects/microinfer/">
 <meta property="og:image" content="https://nullinthehead.github.io/DA-Portfolio/assets/social.png">
+<meta property="og:image:alt" content="Niharika Choudhary and a three-layer diagram of a direct-mapped cache">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="../../assets/icon.svg">
 <link rel="canonical" href="https://nullinthehead.github.io/DA-Portfolio/projects/microinfer/">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../../assets/fonts/space-grotesk.woff2">
 <link rel="stylesheet" href="../../assets/style.css">
 <script defer src="../../assets/site.js"></script>
+
 </head>
 <body id="home">
 <a class="skip" href="#content">Skip to content</a>
@@ -39,7 +43,7 @@
  <h1>MicroInfer<i>.</i></h1>
  <p class="lead">A C++ inference engine for GPT-2 and Qwen that measures the cost of smaller weights on a CPU.</p>
  <div class="inline-links"><a class="button primary" href="https://github.com/NullInTheHead/microinfer/blob/main/demo.mp4" target="_blank" rel="noopener noreferrer">Captioned walkthrough<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="button" href="https://github.com/NullInTheHead/microinfer" target="_blank" rel="noopener noreferrer">GitHub repository<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
- </div><div class="case-graphic microinfer"><div class="art" aria-hidden="true"><div class="mi-art"><div class="plot-title">GPT-2 <span>WEIGHTS / MiB</span></div><div class="plot-row" style="--n:0"><span>FP32</span><div><i style="--w:100%"></i></div><b>474.70</b></div><div class="plot-row" style="--n:1"><span>INT8</span><div><i style="--w:27.099220560353903%"></i></div><b>128.64</b></div><div class="plot-row" style="--n:2"><span>INT4*</span><div><i style="--w:14.689277438382137%"></i></div><b>69.73</b></div><small>* CENTERED</small></div></div></div></div>
+ </div><div class="case-graphic microinfer"><div class="art" aria-hidden="true"><div class="mi-art"><div class="plot-title">GPT-2 <span>WEIGHTS / MiB</span></div><div data-size="474.7" data-perplexity="29.9511" class="plot-row" style="--n:0"><span>FP32</span><div><i style="--w:100%"></i></div><b>474.70</b></div><div data-size="128.64" data-perplexity="30.2415" class="plot-row" style="--n:1"><span>INT8</span><div><i style="--w:27.099220560353903%"></i></div><b>128.64</b></div><div data-size="69.73" data-perplexity="33.7608" class="plot-row" style="--n:2"><span>INT4*</span><div><i style="--w:14.689277438382137%"></i></div><b>69.73</b></div><small>* CENTERED</small></div></div></div></div>
  <dl class="stats"><div><dt>Targets per format</dt><dd>286,440</dd></div><div><dt>Centered INT4 file</dt><dd>69.73 MiB</dd></div><div><dt>Matched Q4_0 decode</dt><dd>74.9 t/s</dd></div></dl>
  </div>
  <div class="wrap story">
