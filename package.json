@@ -1,0 +1,11 @@
+{
+  "name": "engineering-portfolio",
+  "private": true,
+  "scripts": {
+    "build": "node _src/build.mjs",
+    "test": "node --test _src/site.test.mjs",
+    "test:browser": "node _src/browser.cjs"
+  },
+  "engines": {"node": ">=20"},
+  "devDependencies": {"axe-core": "4.14.1", "playwright": "1.62.1"}
+}
