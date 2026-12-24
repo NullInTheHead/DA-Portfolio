@@ -420,28 +420,28 @@ export const projects = [
     field: "Full-stack development",
     type: "Application",
     status: "Live demo",
-    tools: ["React", "Node.js", "Express", "Prisma", "MySQL"],
+    tools: ["React", "Node.js", "Express", "Prisma", "PostgreSQL"],
     summary: "A habit tracker that counts each check-in once and gives partners separate histories.",
     question: "What if both tabs check off the same habit?",
     problem:
       "Two quick requests should never earn two rewards. A partner also needs to see progress without gaining control over someone else’s entries.",
     role: "I built the React dashboard and Express API, aligned the Prisma migrations with the data model and added tests for shared goals and concurrent check-ins.",
-    pipeline: ["Local calendar day", "Permission check", "MySQL transaction", "Progress view"],
+    pipeline: ["Local calendar day", "Permission check", "PostgreSQL transaction", "Progress view"],
     build:
       "The server resolves the user’s calendar day and checks the schedule. It records the completion, reconciles the daily bonus and updates the score in a single transaction. Partners have separate log entries.",
     choice:
       "A unique constraint on habit, participant and day catches duplicates at the database. Taking locks in a consistent order also protects totals when requests arrive together.",
     result:
-      "On an isolated MySQL database, tests verified duplicate check-ins, partner consent, account boundaries and bonus updates. The public tour lets visitors try a check-in and see the history without creating an account.",
+      "Integration tests on PostgreSQL cover duplicate check-ins, partner consent, account boundaries and bonus updates. The public tour lets visitors check off a habit and explore its history without signing up.",
     limit:
-      "The tour keeps sample activity in this tab. The hosted API runs independently. Persistent sign-in requires the original MySQL service and a compatible schema.",
-    next: "Verify the existing database and migration history, then repeat the authenticated browser tests against a staging deployment.",
+      "The sample tour stays in one browser tab. Accounts save habits in PostgreSQL. The free API can take a while to wake up, and a server restart ends active sessions.",
+    next: "Measure how long the dashboard takes to load for accounts with a full year of check-ins and compare repeat visits with cold starts.",
     stats: [
       ["React", "Interface"],
       ["Express", "HTTP API"],
-      ["MySQL", "Storage"],
+      ["PostgreSQL", "Storage"],
     ],
-    demoNote: "Choose “Explore the demo” to try sample habits. Account sign-in is currently unavailable.",
+    demoNote: "Choose “Explore the demo” for sample habits or create an account to save your own. The first sign-in can take a minute.",
     demo: ["Try the habit tracker", "https://momentum-pearl.vercel.app/"],
     image: "momentum.png",
     alt: "Momentum habit dashboard with a sample daily schedule and check-in controls.",
