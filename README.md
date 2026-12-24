@@ -2,7 +2,14 @@
 
 [Portfolio](https://nullinthehead.github.io/DA-Portfolio/) · [GitHub](https://github.com/NullInTheHead)
 
-A static portfolio of fourteen projects across machine learning, analytics, application development and computer systems. The three original analytics studies remain together under Data Analytics & Business Intelligence.
+Fourteen case studies, from a 1 KiB Verilog cache to a visual inspection system. The website works as static HTML, with interactive examples and scroll-linked transitions in supported browsers.
+
+| Start here | Try this |
+|---|---|
+| [VisionGuard](https://nullinthehead.github.io/DA-Portfolio/projects/visionguard/) | Find a defect that slipped past the threshold. |
+| [MicroInfer](https://nullinthehead.github.io/DA-Portfolio/projects/microinfer/) | Compare a smaller model file with the quality it gives up. |
+| [LedgerLens](https://nullinthehead.github.io/DA-Portfolio/projects/ledgerlens/) | Follow an invoice field back to its source. |
+| [Project index](https://nullinthehead.github.io/DA-Portfolio/#domains) | Filter by domain, technology, project type or status. The three original analytics projects stay together. |
 
 ## Explore
 
