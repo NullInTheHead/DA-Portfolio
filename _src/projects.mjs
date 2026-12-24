@@ -380,9 +380,9 @@ export const projects = [
     build:
       "The pipeline derives eight signals from browsing, cart and purchase events. It scores each visitor with logistic regression. The dashboard shows how each signal changes the score. SQLite records decisions with a revision number so an older tab cannot overwrite a newer review.",
     choice:
-      "I used 28,853 visitors for training and 6,942 different visitors at a later cutoff for testing. Eligibility depends only on the preceding 60 days. The next 30 days determine the inactivity label.",
+      "I trained on 28,853 visitors and tested on 6,942 different visitors at a later cutoff. Only the preceding 60 days determine eligibility. The following 30 days determine inactivity. All 6,942 exported scores matched scikit-learn within 1e−12.",
     result:
-      "Random forest reached 0.780 ROC AUC. Logistic regression reached 0.775 and the recency baseline reached 0.735. I chose logistic regression for the demo because each score can be explained with eight terms. All 6,942 scores agreed with scikit-learn to within 0.000000000001.",
+      "Random forest reached 0.780 ROC AUC. Logistic regression reached 0.775 and the recency baseline reached 0.735. In 2,000 paired resamples, the 95% interval for the forest’s ROC AUC lead over logistic regression ran from −0.0060 to +0.0156. I kept the model that explains each score with eight terms.",
     limit:
       "The public queue uses 240 synthetic visitors. The historical test covers one time period, with 91% of visitors inactive. The model ranks risk. Whether an intervention would change behaviour remains an open question.",
     next: "Evaluate more time windows and test the value of outreach against a no-contact group. At a 10% review budget, the recency baseline actually had slightly better precision than logistic regression.",
