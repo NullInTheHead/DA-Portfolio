@@ -240,7 +240,7 @@ function pipeline(p) {
   return `<ol class="pipeline">${p.pipeline.map((step, i) => `<li style="--step:${i}"><span>${num(i + 1)}</span>${esc(step)}${i < 3 ? icon("right") : ""}</li>`).join("")}</ol>`;
 }
 function figure(file, caption, alt) {
-  const src = `../../assets/work/${file}.webp`;
+  const src = `../../assets/work/${file.endsWith(".png") ? file : file + ".webp"}`;
   return `<figure class="evidence"><a href="${src}" target="_blank" rel="noopener noreferrer" aria-label="Open larger image of ${esc(alt)}"><img loading="lazy" src="${src}" alt="${esc(alt)}"></a><figcaption>${esc(caption)}</figcaption></figure>`;
 }
 function detail(p, i) {
