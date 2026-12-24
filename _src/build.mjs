@@ -258,7 +258,7 @@ function detail(p, i) {
  <div class="case-grid"><div><div class="byline">${icon(p.domain)} ${esc(p.field)} <span>/</span> ${esc(p.status)} ${p.team ? "<span>/</span> Team project" : ""}</div>
  <h1>${esc(p.name)}<i>.</i></h1>
  <p class="lead">${esc(p.summary)}</p>
- <div class="inline-links">${p.demo ? link(p, p.demo, "button primary") : ""}${external(source(p), "GitHub repository", "button")}</div>
+ <div class="inline-links">${p.demo ? link(p, p.demo, "button primary") : ""}${external(source(p), "GitHub repository", "button")}</div>${p.demoNote ? `<p class="demo-note">${esc(p.demoNote)}</p>` : ""}
  </div><div class="case-graphic ${p.id}">${p.featured ? `<div class="art" aria-hidden="true">${pictures[p.id].replaceAll('src="assets/', 'src="../../assets/')}</div>` : illustration(p)}</div></div>
  <dl class="stats">${p.stats.map(([v, k]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
  </div>

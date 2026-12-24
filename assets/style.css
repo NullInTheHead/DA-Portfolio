@@ -1157,6 +1157,13 @@ footer .wrap {
 .case-head {
   padding-block: 50px 0;
 }
+.case-head .demo-note {
+  max-width: 49ch;
+  margin: 1rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
 .case-head > .text-link {
   margin-bottom: 60px;
 }
