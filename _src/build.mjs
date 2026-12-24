@@ -117,7 +117,7 @@ ${base ? "" : '<link rel="stylesheet" href="assets/showcase.css">\n<script defer
     .join("")}</nav>
   <div class="actions">
    <button class="round motion" aria-label="Pause motion" title="Pause motion" hidden>${icon("pause")}${icon("play")}</button>
-   ${external(me.resume, "Résumé", "button small")}
+   ${external(base + me.resume, "Résumé", "button small")}
    <button class="round burger" aria-controls="nav" aria-expanded="false" aria-label="Open navigation" hidden>${icon("menu")}${icon("close")}</button>
   </div>
  </div>
@@ -213,7 +213,8 @@ function home() {
  <div id="groups">${["data", "ml", "software", "systems"]
    .map(
      (id) => `<section class="group ${id}" data-group="${id}" aria-labelledby="group-${id}">
- <div class="group-heading"><span>${icon(id)}</span><div><h3 id="group-${id}">${esc(domains[id].title)}</h3><p>${esc(domains[id].note)}</p></div>${motif(id)}</div>
+ <div class="group-heading"><span>${icon(id)}</span><div><h3 id="group-${id}">${esc(domains[id].title)}</h3><p>${esc(domains[id].note)}</p>
+ ${id === "data" ? external(me.analyticsResume, "Data Analyst résumé", "link analytics-resume") : ""}</div>${motif(id)}</div>
  <div>${inDomain(id).map(row).join("")}</div>
  </section>`,
    )
@@ -225,13 +226,13 @@ function home() {
  <p>I’m Niharika, a B.Tech student in Computer Science &amp; Artificial Intelligence at Newton School of Technology.</p>
  <p>My GitHub handle is NullInTheHead. My browser tabs would like to dispute that.</p>
  <p>I like questions that take me across a few layers of a system. “Why is this slow?” might end in a database query, a Python loop or a long afternoon with a CPU profiler.</p>
- <div class="inline-links">${external(me.resume, "View résumé")}${external(me.linkedin, "LinkedIn")}</div>
+ <div class="inline-links">${external(me.resume, "AI/ML résumé")}${external(me.linkedin, "LinkedIn")}</div>
  </div><div class="toolkit"><h3>Technical toolkit</h3><dl>${toolkit.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl></div>
  </section>
  <section id="contact" class="contact"><div class="wrap">${label("04 / Contact")}<h2>Get in touch<span>.</span></h2><p>I’m open to internships, collaborations and extremely specific bug reports.</p>
  <div class="email"><a href="mailto:${me.email}">${me.email} ${icon("out")}</a><button class="round" id="copy" aria-label="Copy email address" title="Copy email address" hidden>${icon("copy")}${icon("check")}</button></div>
  <span role="status" id="copy-state"></span>
- <div class="inline-links">${external(me.github, "GitHub")}${external(me.linkedin, "LinkedIn")}${external(me.resume, "Résumé")}</div>
+ <div class="inline-links">${external(me.github, "GitHub")}${external(me.linkedin, "LinkedIn")}${external(me.resume, "AI/ML résumé")}</div>
  </div></section>`,
   });
 }

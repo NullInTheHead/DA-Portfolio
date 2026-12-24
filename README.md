@@ -35,6 +35,7 @@ The build and static tests use Node built-ins. Playwright and axe-core are test 
 ## Files
 
 - `_src/projects.mjs` holds project data, results, attributions, links and contact details.
+- `assets/resumes/` contains the AI/ML PDF used by the main navigation and the Data Analyst PDF linked from Data Analytics & BI. Replace the matching PDF in place to update it without changing the public URL.
 - `_src/build.mjs` writes the homepage, study pages, site icon and 404 document. `_src/chip.mjs` and `_src/graphics.mjs` draw the diagrams. `_src/showcase.mjs` supplies the recorded examples and controls.
 - `assets/style.css` and `assets/site.js` handle layout, navigation, the index, cache reads and figure viewer. `assets/showcase.css` and `assets/showcase.js` handle the homepage demonstration.
 - `_src/site.test.mjs` checks data and generated paths. `_src/browser.cjs` checks responsive layouts, controls, keyboard focus, image decoding, browser errors and selected WCAG rules.

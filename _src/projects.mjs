@@ -5,8 +5,8 @@ export const identity = {
   github: "https://github.com/NullInTheHead",
   linkedin: "https://linkedin.com/in/niha-rika",
   email: "niharikac983@gmail.com",
-  resume:
-    "https://github.com/NullInTheHead/B_G8_HOUSEPRICELIST/blob/main/resume%20and%20portfolio/niharika/resume.pdf",
+  resume: "assets/resumes/Niharika-Choudhary-AI-ML-Resume.pdf",
+  analyticsResume: "assets/resumes/Niharika-Choudhary-Data-Analyst-Resume.pdf",
   site: "https://nullinthehead.github.io/DA-Portfolio/",
 };
 export const domains = {

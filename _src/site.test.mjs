@@ -57,6 +57,27 @@ test("every study appears once in a named domain", () => {
   }
 });
 
+test("the main résumé follows every page and analytics has its own PDF", () => {
+  const { resume, analyticsResume } = identity;
+  assert.notEqual(resume, analyticsResume);
+  for (const path of [resume, analyticsResume]) {
+    assert.match(path, /^assets\/resumes\/[^/]+\.pdf$/);
+    const bytes = readFileSync(new URL(path, root));
+    assert.equal(bytes.toString("ascii", 0, 5), "%PDF-");
+  }
+  for (const source of documents) {
+    const html = read(source);
+    const header = html.match(/<header[^>]*>([\s\S]*?)<\/header>/)[1];
+    const path = header.match(/href="([^"]+)"[^>]*>Résumé</)?.[1];
+    assert.ok(path, source);
+    assert.equal(new URL(path, new URL(source, site)).href, new URL(resume, site).href);
+  }
+  const analytics = home.match(/<section [^>]*data-group="data"[^>]*>([\s\S]*?)<\/section>/)[1];
+  assert.ok(analytics.includes('href="' + analyticsResume + '"'));
+  assert.equal(home.split('href="' + analyticsResume + '"').length - 1, 1);
+  assert.equal(home.split('href="' + resume + '"').length - 1, 3);
+});
+
 test("the index exposes all filters and three benchmark controls", () => {
   for (const key of Object.keys(domains)) assert.ok(home.includes('data-domain="' + key + '"'));
   for (const key of ["technology", "status", "type"])

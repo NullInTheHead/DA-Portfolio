@@ -988,6 +988,17 @@ select:hover {
   color: var(--muted);
   max-width: 22em;
 }
+.analytics-resume {
+  color: var(--group);
+  margin-top: 8px;
+  min-height: 40px;
+  align-items: center;
+}
+.analytics-resume:hover {
+  color: var(--group);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
 .project-row {
   display: grid;
   grid-template-columns: 1fr auto;

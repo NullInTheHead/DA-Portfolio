@@ -14,6 +14,7 @@ const types = {
   ".svg": "image/svg+xml",
   ".webp": "image/webp",
   ".png": "image/png",
+  ".pdf": "application/pdf",
   ".css": "text/css",
   ".js": "application/javascript",
 };
