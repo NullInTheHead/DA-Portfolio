@@ -549,15 +549,15 @@ export const projects = [
     result:
       "The sample trades produce a cost of $11,955 and a value of $13,506.75 at the supplied prices. The $1,551.75 difference is still unrealised. Sales have already realised another $93. Tests cover partial sales, invalid quantities, concurrent writes and access between accounts.",
     limit:
-      "The public demo stores simulated trades in this browser. It uses labelled sample prices until refreshed. Account permissions were tested with Firebase emulators. Production cloud sync is disabled pending a rules review.",
-    next: "Validate the Firestore rules against the intended project before enabling account sync. Test longer trade histories and document the rounding policy for other currencies.",
+      "Guest trades stay in browser storage. Signed-in accounts use Firebase Authentication and owner-scoped Firestore records. The production Spark project starts with an empty journal. Prices are simulated until refreshed, and the app never places orders.",
+    next: "Monitor the Firestore free-tier quotas and test longer histories as account usage grows.",
     stats: [
       ["8", "Supported assets"],
       ["250", "Trades per asset"],
       ["4", "Price decimal places"],
     ],
     demoNote: "Try a simulated trade without signing in. The demo saves entries in this browser.",
-    demo: ["Try paper trades", "https://invest-mate-five.vercel.app/"],
+    demo: ["Try paper trades", "https://invest-mate-five.vercel.app/demo"],
     image: "investmate.png",
     alt: "InvestMate sample portfolio with a holdings table, allocation chart and realised and unrealised gains.",
     caption: "A sample portfolio built from trades. All prices and balances shown here are illustrative.",
